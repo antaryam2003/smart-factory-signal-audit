@@ -13,7 +13,7 @@
 | **GitHub Repository Link** | https://github.com/antaryam2003/smart-factory-signal-audit | ✅ Public |
 | **Research paper link** | https://smartfactoryresearchpaper.netlify.app | ✅ Public |
 | **Deployed project link** | https://smart-factory-signal-audit.streamlit.app | ✅ Live |
-| **Project Feedback video link** | *(to be recorded)* | ⬜ Pending |
+| **Project Feedback video link** | https://drive.google.com/file/d/1AfkrIJJlGS4R1dbwdL0awxI1IKkkW_Mh/view?usp=sharing | ✅ Public |
 
 > All fields must contain valid URLs starting with `https://`.
 
